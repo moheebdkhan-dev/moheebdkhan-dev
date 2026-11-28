@@ -1,16 +1,11 @@
-## Hi there 👋
+## Hi there, I'm Moheeb Dkhan👋
+- An IT student at Damascus university.
+- I expand my programming knowledge and get experience with ProgrammingAdvices.com platform.
+- I share every project that i did on this Github account.
 
-<!--
-**moheebdkhan-dev/moheebdkhan-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# My learning timeline
+- So far, I have studied 13 courses, every course was like a step forward in programming.
+I learned how i can divide big problems into smaller subproblems and solve each subproblem individually then compound them together to solve the big problem.
+- Each problem and each project enhance my logic and problem-solving skills.
+- I have built many projects, Each project was compatible with my level at that time.
+- All projects that i have built recently were in C++ which was a perfect tool to learn programming fundamentals, and now i am moving to C# to be another tool to learn another programming fundamentals and desktop development.
